@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<components>
+
+  <motherboards>
+    <motherboard>
+      <name>ASUS Prime B550-PLUS</name>
+      <manufacturer>ASUS</manufacturer>
+      <socket>AM4</socket>
+      <ramType>DDR4</ramType>
+    </motherboard>
+
+    <motherboard>
+      <name>MSI MPG Z690 Carbon</name>
+      <manufacturer>MSI</manufacturer>
+      <socket>LGA1700</socket>
+      <ramType>DDR5</ramType>
+    </motherboard>
+
+    <motherboard>
+      <name>Gigabyte B660M DS3H</name>
+      <manufacturer>Gigabyte</manufacturer>
+      <socket>LGA1700</socket>
+      <ramType>DDR4</ramType>
+    </motherboard>
+  </motherboards>
+
+  <cpus>
+    <cpu>
+      <name>AMD Ryzen 5 5600X</name>
+      <manufacturer>AMD</manufacturer>
+      <socket>AM4</socket>
+      <cores>6</cores>
+    </cpu>
+
+    <cpu>
+      <name>Intel Core i7-12700K</name>
+      <manufacturer>Intel</manufacturer>
+      <socket>LGA1700</socket>
+      <cores>12</cores>
+    </cpu>
+
+    <cpu>
+      <name>Intel Core i5-12400</name>
+      <manufacturer>Intel</manufacturer>
+      <socket>LGA1700</socket>
+      <cores>6</cores>
+    </cpu>
+  </cpus>
+
+  <rams>
+    <ram>
+      <name>Corsair Vengeance LPX 16GB</name>
+      <manufacturer>Corsair</manufacturer>
+      <type>DDR4</type>
+      <sizeGB>16</sizeGB>
+    </ram>
+
+    <ram>
+      <name>Kingston Fury Beast 32GB</name>
+      <manufacturer>Kingston</manufacturer>
+      <type>DDR5</type>
+      <sizeGB>32</sizeGB>
+    </ram>
+
+    <ram>
+      <name>G.Skill Ripjaws V 8GB</name>
+      <manufacturer>G.Skill</manufacturer>
+      <type>DDR4</type>
+      <sizeGB>8</sizeGB>
+    </ram>
+  </rams>
+
+  <gpus>
+    <gpu>
+      <name>NVIDIA GeForce RTX 4070</name>
+      <manufacturer>NVIDIA</manufacturer>
+      <memoryGB>12</memoryGB>
+    </gpu>
+
+    <gpu>
+      <name>AMD Radeon RX 7800 XT</name>
+      <manufacturer>AMD</manufacturer>
+      <memoryGB>16</memoryGB>
+    </gpu>
+  </gpus>
+
+  <psus>
+    <psu>
+      <name>Corsair RM750x</name>
+      <manufacturer>Corsair</manufacturer>
+      <watt>750</watt>
+      <modular>true</modular>
+    </psu>
+
+    <psu>
+      <name>Seasonic Focus GX-650</name>
+      <manufacturer>Seasonic</manufacturer>
+      <watt>650</watt>
+      <modular>true</modular>
+    </psu>
+  </psus>
+
+</components>
